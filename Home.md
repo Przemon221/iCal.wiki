@@ -2,7 +2,9 @@
 
 
 
-	Nasz iCal jest aplikacją pozwalająca na dodawanie wydarzeń wraz z opisami, datą początku i końca,  następnie wygenerowanie pliku który może zostać zaimportowany do google kalendarza, działa to również w drugą stronę  plik z wydarzeniami z google kalendarza można zaimportować do iCal np. zedytować i znów przerzucić do kalendarza google. 
+	Nasz iCal jest aplikacją pozwalająca na dodawanie wydarzeń wraz z opisami, datą początku i końca,  następnie wygenerowanie pliku który może zostać zaimportowany do google kalendarza, działa to również w drugą stronę  plik z wydarzeniami z google kalendarza można zaimportować do iCal np. zedytować i znów przerzucić do kalendarza google.
+
+### **Był to projekt do zrealizowania na uczelnie. **
 
 W tworzeniu wyżej wymienionego programu udział brali:
 
