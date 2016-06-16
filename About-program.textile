@@ -5,7 +5,7 @@ Pakiety:
 	ourMethod zawierający klasy:
 			Clear – odpowiedzialna za czyszczenie pól tekstowych
 			New  - odpowiedzialna za dodawanie nowych wydarzeń do „listy”
-			Options – odpowiedzialną za wybór rozszerzenia do jakiego generowany ma 			być plik kalendarza a tak że za małe estetyczne elementy (bg color)
+			Options – odpowiedzialną za wybór rozszerzenia do jakiego generowany ma 			być plik kalendarza a także za małe estetyczne elementy (bg color)
 			TimeZone – klasa przechowująca strefy czasowe 
 			GenerateButton – klasa odpowiadajaca za generowanie pliku kalendarza
 			LoadButton – klasa która pozwala na załadowanie pliku kalendarza 				pobranego z google kalendarz.
