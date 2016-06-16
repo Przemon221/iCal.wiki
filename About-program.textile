@@ -10,3 +10,5 @@ Pakiety:
 			GenerateButton – klasa odpowiadajaca za generowanie pliku kalendarza
 			LoadButton – klasa która pozwala na załadowanie pliku kalendarza 				pobranego z google kalendarz.
 			EventCreator – klasa odpowiedzialna za wprowadzanie parametrów wydarzeń.
+
+!https://s32.postimg.org/4g927fyad/i_Cal.jpg(iCal IMG)!
