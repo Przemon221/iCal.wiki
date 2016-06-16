@@ -23,3 +23,11 @@ Jakub Adoloński był odpowiedzialny za przycisk „Clear” i „Timezone”
 Adam Biadaszkiewicz i Marcin Materek  odpowiedzialni byli za przycisk „Options”
 
 Za testy jednostkowe odpowiedzialni byli Jakub Adoliński i Przemek Kwiatkowski.
+
+GUI przygotowali: 
+Przemysław Matwiejczuk
+Arkadiusz Trando
+
+Szablon HTML przygotował 
+Przemysław Matwiejczuk
+Jakub Adoliński
